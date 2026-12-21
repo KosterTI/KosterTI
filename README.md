@@ -1,16 +1,19 @@
-## Hi there 👋
+# KosterTI
 
-<!--
-**KosterTI/KosterTI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Our Passion: HPC | DATA | AI
 
-Here are some ideas to get you started:
+Technology, innovation and engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Areas of Expertise
+
+- High-Performance Computing (HPC)
+- Scientific Computing
+- Artificial Intelligence
+- Data Engineering
+- Engineering Simulation
+- IT Infrastructure
+
+## Websites
+
+- [KosterTI](https://www.kosterti.com/)
+- [Taurivan](https://kosterti-taurivan.com/)
